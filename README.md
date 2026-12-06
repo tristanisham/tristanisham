@@ -16,7 +16,7 @@
 
 - 📫 How to reach me **tristan@isham.co**
 
-- 📄 Know about my experiences [https://tristan.cx/resume.pdf](https://tristan.cx/resume.pdf)
+- 📄 Know about my experiences [https://www.tristanisham.com/resume.pdf](https://www.tristanisham.com/resume.pdf)
 
 - ⚡ Fun fact **I make money from Reddit**
 
