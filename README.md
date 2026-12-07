@@ -1,8 +1,8 @@
 # Tristan Isham
 
-- [Résumé (PDF)](https://www.tristanisham.com/resume.pdf)
-- [tristan@isham.co](mailto:tristan@isham.co)
-- [tristanisham.com](https://www.tristanisham.com/)
+- 📄 Read my [résumé](https://www.tristanisham.com/resume.pdf)
+- 📫 Contact me at [tristan@isham.co](mailto:tristan@isham.co)
+- 👨‍💻 See what I’ve been [working on](https://www.tristanisham.com/)
 
 ## What I’m shipping
 
