@@ -8,14 +8,11 @@
 
 [ZVM](https://github.com/tristanisham/zvm) is a version manager for Zig.
 
-[![ZVM downloads for the six latest stable releases](assets/zvm-downloads.svg)](https://github.com/tristanisham/zvm/releases)
+[![ZVM downloads for the six latest stable releases](https://www.tristanisham.com/cards/zvm-downloads.svg)](https://github.com/tristanisham/zvm/releases)
 
 ## Recent writing
 
-<!-- latest-writing:start -->
-- [Tokenmaxxing is a Race to Nowhere](https://www.tristanisham.com/blog/tokenmaxxing-is-a-race-to-nowhere) · Oct 20, 2026
-- [Don't Let AI Deskill You](https://www.tristanisham.com/blog/dont-let-ai-deskill-you) · Oct 16, 2026
-<!-- latest-writing:end -->
+[![Two recent posts from Tristan Isham](https://www.tristanisham.com/cards/recent-writing.svg)](https://www.tristanisham.com/blog)
 
 [All posts](https://www.tristanisham.com/blog) · [Sponsor my open-source work](https://github.com/sponsors/tristanisham)
 
