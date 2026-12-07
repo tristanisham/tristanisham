@@ -12,7 +12,7 @@
 
 ## Recent writing
 
-[![Two recent posts from Tristan Isham](https://www.tristanisham.com/cards/recent-writing.svg)](https://www.tristanisham.com/blog)
+[![Recent posts from Tristan Isham](https://www.tristanisham.com/cards/recent-writing.svg)](https://www.tristanisham.com/blog)
 
 [All posts](https://www.tristanisham.com/blog) · [Sponsor my open-source work](https://github.com/sponsors/tristanisham)
 
