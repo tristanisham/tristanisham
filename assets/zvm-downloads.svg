@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="342" viewBox="0 0 640 342" role="img" aria-labelledby="title desc">
+<title id="title">ZVM downloads</title>
+<desc id="desc">v0.9.6: 837 downloads; v0.9.5: 2,388 downloads; v0.9.4: 1,584 downloads; v0.9.3: 774 downloads; v0.9.1: 5,153 downloads; v0.8.29: 1,975 downloads. GitHub release binaries only. Totals since each release.</desc>
+<rect x="1" y="1" width="638" height="340" rx="17" fill="#141920" stroke="#334151" stroke-width="2"/>
+<g font-family="system-ui, sans-serif">
+<text x="26" y="40" font-size="25" font-weight="700" fill="#F7F9FC">ZVM downloads</text>
+<text x="26" y="67" font-size="16" fill="#B9C5D4">Latest release: v0.9.6 · Dec 02, 2026</text>
+<text x="26" y="107" font-size="17" fill="#E8EDF4">v0.9.6</text>
+<rect x="112" y="91" width="418" height="19" rx="5" fill="#263342"/>
+<rect x="112" y="91" width="68" height="19" rx="5" fill="#F7A840"/>
+<text x="612" y="107" font-size="17" text-anchor="end" fill="#F7F9FC">837</text>
+<text x="26" y="141" font-size="17" fill="#E8EDF4">v0.9.5</text>
+<rect x="112" y="125" width="418" height="19" rx="5" fill="#263342"/>
+<rect x="112" y="125" width="194" height="19" rx="5" fill="#839CB7"/>
+<text x="612" y="141" font-size="17" text-anchor="end" fill="#F7F9FC">2,388</text>
+<text x="26" y="175" font-size="17" fill="#E8EDF4">v0.9.4</text>
+<rect x="112" y="159" width="418" height="19" rx="5" fill="#263342"/>
+<rect x="112" y="159" width="128" height="19" rx="5" fill="#839CB7"/>
+<text x="612" y="175" font-size="17" text-anchor="end" fill="#F7F9FC">1,584</text>
+<text x="26" y="209" font-size="17" fill="#E8EDF4">v0.9.3</text>
+<rect x="112" y="193" width="418" height="19" rx="5" fill="#263342"/>
+<rect x="112" y="193" width="63" height="19" rx="5" fill="#839CB7"/>
+<text x="612" y="209" font-size="17" text-anchor="end" fill="#F7F9FC">774</text>
+<text x="26" y="243" font-size="17" fill="#E8EDF4">v0.9.1</text>
+<rect x="112" y="227" width="418" height="19" rx="5" fill="#263342"/>
+<rect x="112" y="227" width="418" height="19" rx="5" fill="#839CB7"/>
+<text x="612" y="243" font-size="17" text-anchor="end" fill="#F7F9FC">5,153</text>
+<text x="26" y="277" font-size="17" fill="#E8EDF4">v0.8.29</text>
+<rect x="112" y="261" width="418" height="19" rx="5" fill="#263342"/>
+<rect x="112" y="261" width="160" height="19" rx="5" fill="#839CB7"/>
+<text x="612" y="277" font-size="17" text-anchor="end" fill="#F7F9FC">1,975</text>
+<text x="26" y="319" font-size="15" fill="#B9C5D4">GitHub release binaries only · totals since each release</text>
+</g></svg>
